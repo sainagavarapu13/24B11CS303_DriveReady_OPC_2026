@@ -3,7 +3,7 @@
 ## Project Overview 
 Build an AI-powered chatbot for **Sweet Crumbs Home Bakery** using LangChain and Groq. The chatbot answers customer questions about bakery products and services while following predefined business rules.
 
-## Technologies Used
+## Technologies Used 
 - Python
 - Google Colab
 - LangChain
