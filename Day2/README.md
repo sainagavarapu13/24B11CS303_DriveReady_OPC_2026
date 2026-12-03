@@ -107,17 +107,3 @@ The chatbot was tested with the following customer interactions:
 | 7 | What is the price of five cupcakes? | Calculate ₹400 |
 | 8 | Can you help me plan a birthday surprise? | Refer unknown services to the owner |
 | 9 | Bye | End the conversation politely |
-
-## Additional Practical Tasks – Your 10%
-
-1. **Prompt Engineering:** Remove the RULES section and test how the chatbot responds to unsupported delivery requests. Restore the rules and compare the responses.
-
-2. **Few-Shot Prompting:** Create a simple business-message classifier using three examples and test it with five new messages.
-
-3. **Structured JSON Output:** Ask the chatbot to return order details in JSON format containing name, item, quantity, date, and eggless preference. Parse the response using `json.loads()` with exception handling.
-
-4. **Conversation Memory:** Change `MAX_TURNS` to 2, provide your name, continue the conversation for three turns, and check whether the chatbot remembers your name.
-
-5. **Build Your Own Business Chatbot:** Adapt the implementation for another business using:
-   - A product or service dictionary.
-   - A system prompt
