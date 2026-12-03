@@ -1,23 +1,5 @@
 # Day 3 – Sweet Crumbs AI Assistant Using LangChain
 
-## Project Overview
-
-Build an AI-powered customer support assistant for Sweet Crumbs Home Bakery using LangChain and the Groq API.
-
-The assistant answers customer questions using predefined bakery information, remembers previous conversations, follows business rules, and handles customer queries in English or Telugu.
-
-## Technologies Used
-
-- Python
-- Google Colab
-- LangChain
-- LangChain Groq
-- Groq API
-- ChatPromptTemplate
-- MessagesPlaceholder
-- StrOutputParser
-- CSV
-
 ## Implementation
 
 ### 1. Environment Setup
