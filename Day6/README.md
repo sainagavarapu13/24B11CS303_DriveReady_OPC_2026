@@ -1,20 +1,8 @@
 # Day 6 – Workflows, Planning and LangGraph
 
-## Overview
 Day 6 focuses on building structured AI workflows using **LangGraph**. The main objective is to understand how workflows and AI agents work together, implement message routing, manage shared state, and create conditional paths using LangGraph.
 
 The implementation is based on the **Sweet Crumbs Home Bakery** case study, where customer messages are automatically classified and routed to the appropriate handler.
-
-## Objectives
-- Understand the difference between workflows and AI agents.
-- Learn planning techniques: Chain-of-Thought, ReAct, and Plan-and-Execute.
-- Implement a message router using Python and conditional statements.
-- Understand state management using `TypedDict`.
-- Build workflows using LangGraph's `StateGraph`.
-- Implement nodes, edges, and conditional edges.
-- Visualize workflows using Mermaid diagrams.
-- Monitor execution using LangGraph streaming.
-- Integrate multiple specialized AI agents into a single workflow.
 
 ## Concepts Covered
 
